@@ -1,1 +1,2 @@
-Welcome to the ProjectAzur wiki!
+2018年卒業作品展示会へのゲーム「ProjectAzur」のWikiになります。
+
